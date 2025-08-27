@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Complete Project",
+    "description": "Finish the dashboard project",
+    "status": "In Progress",
+    "dueDate": "2025-09-01"
+  },
+  {
+    "id": 2,
+    "title": "Read Book",
+    "description": "Read 20 pages of a tech book",
+    "status": "Pending",
+    "dueDate": "2025-09-05"
+  }
+]
